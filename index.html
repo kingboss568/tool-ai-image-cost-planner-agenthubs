@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Image Cost Planner | agenthubs.org</title>
+  <meta name="description" content="SaaS-style command center with the flagship tool, saved projects, and workflow shortcuts.">
+  <link rel="canonical" href="https://imagecost.agenthubs.org/">
+  <meta name="google-adsense-account" content="ca-pub-0268893833921284">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body style="--bg:#f3f6f2;--panel:#fffdf7;--ink:#1e2927;--accent:#16736d;--accent-2:#bf7335;--line:#c9d5cf">
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">AI</span><span>agenthubs.org</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="./tool/">Tool</a>
+      <a href="./templates/">Templates</a>
+      <a href="./workspace/">Workspace</a>
+      <a href="./plans/">Plans</a>
+    </nav>
+  </header>
+  <main>
+    
+    <section class="saas-hero">
+    <div class="saas-panel">
+      <p class="eyebrow">AI Ops</p>
+      <h1>AI Image Cost Planner</h1>
+      <p class="lede">undefined</p>
+      <div class="action-row">
+        <a class="button" href="./tool/">Open full tool</a>
+        <a class="button secondary" href="./templates/">Browse templates</a>
+      </div>
+    </div>
+    <div class="dashboard-grid">
+      <article class="module-card"><span>Pages</span><strong>13</strong><p>Indexable SaaS sections.</p></article>
+      <article class="module-card"><span>Saved projects</span><strong data-project-count>0</strong><p>Stored in this browser.</p></article>
+      <article class="module-card"><span>AdSense</span><strong>Enabled</strong><p>Auto ads script and account meta installed.</p></article>
+      <article class="module-card"><span>Export</span><strong>JSON / Copy</strong><p>Outputs move into reports and workspace.</p></article>
+    </div>
+  </section><figure class="visual-reference">
+    <img src="./assets/ui-concept.png" alt="AI Image Cost Planner UI concept">
+    <figcaption>
+      <h2>Product Visual System</h2>
+      <p>The interface direction is generated before buildout and kept inside the repository for visual QA.</p>
+      <p>Each tool uses the same SaaS navigation pattern with domain-specific calculator, builder, search, or checklist behavior.</p>
+    </figcaption>
+  </figure><section class="hero-tool" id="tool">
+    <div class="tool-panel">
+      <div class="panel-heading"><h2>Inputs</h2><span class="pill">61 / 85</span></div>
+      <div class="fields-grid" id="toolFields"></div>
+    </div>
+    <div class="result-panel">
+      <div class="result-toolbar">
+        <h2>Result</h2>
+        <div class="toolbar-row">
+          <button class="button secondary" id="copyExport" type="button">Copy output</button>
+          <button class="button secondary" type="button" data-save-current>Save project</button>
+          <button class="button" type="button" data-download-current>Download JSON</button>
+        </div>
+      </div>
+      <div id="toolResult"></div>
+      
+    </div>
+  </section>
+  <section class="content-band">
+    <div class="section-heading"><h2>Use Cases</h2><p>Built for repeat workflows, not one-off thin content.</p></div>
+    <div class="example-grid" id="examples"></div>
+  </section>
+  <section class="content-band">
+    <div class="section-heading"><h2>Limits</h2><p>Every generated result needs professional review before publication or project issue.</p></div>
+    <ul class="checklist" id="limits"></ul>
+  </section>
+  <section class="content-band">
+    <div class="section-heading"><h2>FAQ</h2><p>Short support answers for the SaaS pilot.</p></div>
+    <div id="faq"></div>
+  </section><div class="ad-unit" aria-label="Advertisement"><span>Advertisement</span></div>
+  </main>
+  <footer class="footer"><span>AI Image Cost Planner for agenthubs.org</span><a href="./privacy/">Privacy</a></footer>
+  <script>window.SITE_CONFIG = {"title":"AI Image Cost Planner","kind":"calculator","fields":[{"id":"images","label":"Images per month","type":"number","default":800,"min":0,"step":"1","hint":""},{"id":"variants","label":"Variants each","type":"number","default":2,"min":0,"step":"1","hint":""},{"id":"unitCost","label":"Cost each","type":"number","default":0.04,"min":0,"step":"0.01","hint":""},{"id":"reviewPercent","label":"Redo %","type":"number","default":12,"min":0,"step":"1","hint":""}],"data":{},"engine":{"outputs":[{"label":"Base cost","expr":"images * variants * unitCost","format":"money"},{"label":"Redo cost","expr":"images * variants * unitCost * reviewPercent / 100","format":"money"},{"label":"Total cost","expr":"images * variants * unitCost * (1 + reviewPercent / 100)","format":"money"}],"rules":[],"defaultAdvice":"The result is ready for a planning pass. Review unit assumptions before using it in a live job."},"examples":[{"title":"First working pass","body":"AI Image Cost Planner turns a loose input into a copy-ready output that can be reviewed, saved, or exported."},{"title":"Repeat workflow","body":"The browser workspace keeps saved projects local so repeat visitors can use the same tool without a backend login."},{"title":"Professional review","body":"Use the result as a structured starter, then confirm local rules, project standards, prices, and assumptions before final use."}],"faq":[{"q":"Is AI Image Cost Planner free to use?","a":"Yes. This pilot is a free browser-side SaaS utility with copy, save, and JSON export actions."},{"q":"Does it replace a licensed professional?","a":"No. It creates a useful first pass and checking structure; final decisions still need qualified review."},{"q":"Where are saved projects stored?","a":"Saved projects are kept in this browser's localStorage for the static pilot build."}],"limits":["Do not treat generated outputs as legal, code, engineering, tax, or safety certification.","No private credentials are required by this static site.","Ad placements stay outside primary action controls."]};</script>
+  <script src="./app.js"></script>
+  <script src="./saas.js"></script>
+</body>
+</html>

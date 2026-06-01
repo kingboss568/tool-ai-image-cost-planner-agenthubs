@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imagecost.agenthubs.org/sitemap.xml
