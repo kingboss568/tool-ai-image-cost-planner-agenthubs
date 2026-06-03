@@ -1,16 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://imagecost.agenthubs.org/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/tool/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/tools/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/tool/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/per-image-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/batch-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/upscale-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/api-vs-subscription/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/credit-converter/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/gpu-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/storage-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/cdn-bandwidth-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/redo-cost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/annual-projection/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/token-burn-rate/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/cost-per-client/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/breakeven-images/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/aspect-ratio/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/megapixel/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/print-resolution/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/print-size/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/file-size-estimator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/resize-dimensions/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/crop-ratio/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/upscale-factor/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/tiling-grid/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/dpi-converter/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/color-contrast/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/palette-generator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/prompt-builder/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/negative-prompt/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/generation-schedule/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/seed-tracker/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/batch-naming/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/model-compare/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/provider-compare/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/pre-gen-checklist/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/delivery-checklist/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/license-checklist/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/freelance-pricing/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/margin-calculator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/roi-calculator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/discount-calculator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/invoice-builder/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/package-builder/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/time-savings/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/glossary/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/style-library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/model-library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/workspace/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/templates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/reports/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/examples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/checklists/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imagecost.agenthubs.org/integrations/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/templates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/settings/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/integrations/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/plans/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/faq/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/examples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://imagecost.agenthubs.org/checklists/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://imagecost.agenthubs.org/privacy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
