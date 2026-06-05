@@ -1,0 +1,45 @@
+AI Image Cost Planner
+
+AI Image Cost Planner is a practical ai lab workspace for automation builder teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://imagecost.agenthubs.org/
+- https://imagecost.agenthubs.org/tool/
+- https://imagecost.agenthubs.org/workspace/
+- https://imagecost.agenthubs.org/reports/
+- https://imagecost.agenthubs.org/guides/
+- https://imagecost.agenthubs.org/library/
+- https://imagecost.agenthubs.org/templates/
+- https://imagecost.agenthubs.org/compare/
+- https://imagecost.agenthubs.org/checklists/
+- https://imagecost.agenthubs.org/integrations/
+- https://imagecost.agenthubs.org/settings/
+- https://imagecost.agenthubs.org/plans/
+- https://imagecost.agenthubs.org/faq/
+- https://imagecost.agenthubs.org/privacy/
+- https://imagecost.agenthubs.org/about/
+- https://imagecost.agenthubs.org/guides/estimate-token-spend-1/
+- https://imagecost.agenthubs.org/guides/draft-a-prompt-system-2/
+- https://imagecost.agenthubs.org/guides/compare-model-routes-3/
+- https://imagecost.agenthubs.org/guides/plan-batch-capacity-4/
+- https://imagecost.agenthubs.org/guides/audit-image-generation-costs-5/
+- https://imagecost.agenthubs.org/guides/export-a-workflow-brief-6/
+- https://imagecost.agenthubs.org/guides/estimate-token-spend-7/
+- https://imagecost.agenthubs.org/guides/draft-a-prompt-system-8/
+- https://imagecost.agenthubs.org/guides/compare-model-routes-9/
+- https://imagecost.agenthubs.org/guides/plan-batch-capacity-10/
+- https://imagecost.agenthubs.org/guides/audit-image-generation-costs-11/
+- https://imagecost.agenthubs.org/guides/export-a-workflow-brief-12/
+- https://imagecost.agenthubs.org/guides/estimate-token-spend-13/
+- https://imagecost.agenthubs.org/guides/draft-a-prompt-system-14/
+- https://imagecost.agenthubs.org/guides/compare-model-routes-15/
+- https://imagecost.agenthubs.org/guides/plan-batch-capacity-16/
+- https://imagecost.agenthubs.org/guides/audit-image-generation-costs-17/
+- https://imagecost.agenthubs.org/guides/export-a-workflow-brief-18/
+- https://imagecost.agenthubs.org/guides/estimate-token-spend-19/
+- https://imagecost.agenthubs.org/guides/draft-a-prompt-system-20/
+- https://imagecost.agenthubs.org/guides/compare-model-routes-21/
+- https://imagecost.agenthubs.org/guides/plan-batch-capacity-22/
+- https://imagecost.agenthubs.org/guides/audit-image-generation-costs-23/
+- https://imagecost.agenthubs.org/guides/export-a-workflow-brief-24/
+- https://imagecost.agenthubs.org/guides/estimate-token-spend-25/

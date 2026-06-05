@@ -4,81 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Settings | AI Image Cost Planner</title>
-  <meta name="description" content="Personal defaults stored locally to speed up repeat estimates.">
+  <meta name="description" content="Browser-side preferences for AI Image Cost Planner.">
   <link rel="canonical" href="https://imagecost.agenthubs.org/settings/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="Settings | AI Image Cost Planner">
-  <meta property="og:description" content="Personal defaults stored locally to speed up repeat estimates.">
+  <meta property="og:description" content="Browser-side preferences for AI Image Cost Planner.">
+  <meta property="og:url" content="https://imagecost.agenthubs.org/settings/">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:image" content="https://imagecost.agenthubs.org/assets/visual.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="google-adsense-account" content="ca-pub-0268893833921284">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+  <link rel="preload" as="image" href="../assets/visual.png">
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Settings","description":"Browser-side preferences for AI Image Cost Planner.","url":"https://imagecost.agenthubs.org/settings/","applicationCategory":"BusinessApplication","isPartOf":{"@type":"WebSite","name":"AI Image Cost Planner","url":"https://imagecost.agenthubs.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Image Cost Planner","item":"https://imagecost.agenthubs.org/"},{"@type":"ListItem","position":2,"name":"Settings","item":"https://imagecost.agenthubs.org/settings/"}]}]</script>
 </head>
-<body style="--accent:#4f46e5;--accent-2:#06b6d4;--accent-soft:#eef0ff">
+<body style="--bg:#f7f6f1;--panel:#fffdfa;--ink:#161819;--muted:#626668;--accent:#0f5f69;--accent-2:#c17935;--line:#d8d5cc;--dark:#111517" data-archetype="ai" data-layout="split">
   <header class="topbar">
-    <a class="brand" href="../"><span class="brand-mark">AI</span><span>AI Image Cost Planner<small>agenthubs.org</small></span></a>
-    <nav class="nav" aria-label="Primary">
-      <a href="../" class="">Home</a>
-      <a href="../tools/" class="">All Tools</a>
-      <a href="../tool/" class="">Cost Planner</a>
-      <a href="../workspace/" class="hide-sm">Workspace</a>
-      <a href="../plans/" class="hide-sm">Plans</a>
-      <a href="../tool/" class="cta">Open tool</a>
-    </nav>
+    <a class="brand" href="../"><span class="brand-mark">AI</span><span>imagecost.agenthubs.org</span></a>
+    <nav class="nav" aria-label="Primary"><a href="../tool/">Tool</a><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../templates/">Templates</a><a href="../compare/">Compare</a></nav>
   </header>
   <main>
-    <section class="app-grid">
-      <nav class="side-nav" aria-label="Sections"><p class="group-label">Overview</p><a href="../"><span class="dot"></span>Dashboard</a><a href="../tools/"><span class="dot"></span>All Tools</a><p class="group-label">Cost & Budget</p><a href="../tool/"><span class="dot"></span>Cost Planner</a><a href="../per-image-cost/"><span class="dot"></span>Per-Image Cost</a><a href="../batch-cost/"><span class="dot"></span>Batch Cost</a><a href="../upscale-cost/"><span class="dot"></span>Upscale Cost</a><a href="../api-vs-subscription/"><span class="dot"></span>API vs Subscription</a><a href="../credit-converter/"><span class="dot"></span>Credit Converter</a><a href="../gpu-cost/"><span class="dot"></span>GPU Cost</a><a href="../storage-cost/"><span class="dot"></span>Storage Cost</a><a href="../cdn-bandwidth-cost/"><span class="dot"></span>Bandwidth Cost</a><a href="../redo-cost/"><span class="dot"></span>Redo Cost</a><a href="../annual-projection/"><span class="dot"></span>Annual Projection</a><a href="../token-burn-rate/"><span class="dot"></span>Burn Rate</a><a href="../cost-per-client/"><span class="dot"></span>Cost per Client</a><p class="group-label">Image Specs</p><a href="../aspect-ratio/"><span class="dot"></span>Aspect Ratio</a><a href="../megapixel/"><span class="dot"></span>Megapixels</a><a href="../print-resolution/"><span class="dot"></span>Pixels → Print</a><a href="../print-size/"><span class="dot"></span>Print → Pixels</a><a href="../file-size-estimator/"><span class="dot"></span>File Size</a><a href="../resize-dimensions/"><span class="dot"></span>Resize</a><a href="../crop-ratio/"><span class="dot"></span>Crop Ratio</a><a href="../upscale-factor/"><span class="dot"></span>Upscale Factor</a><a href="../tiling-grid/"><span class="dot"></span>Tiling Grid</a><a href="../dpi-converter/"><span class="dot"></span>Unit Converter</a><a href="../color-contrast/"><span class="dot"></span>Contrast Checker</a><a href="../palette-generator/"><span class="dot"></span>Palette Generator</a><p class="group-label">Workflow</p><a href="../prompt-builder/"><span class="dot"></span>Prompt Builder</a><a href="../negative-prompt/"><span class="dot"></span>Negative Prompt</a><a href="../generation-schedule/"><span class="dot"></span>Schedule Sheet</a><a href="../seed-tracker/"><span class="dot"></span>Seed Tracker</a><a href="../batch-naming/"><span class="dot"></span>Naming Convention</a><a href="../model-compare/"><span class="dot"></span>Model Compare</a><a href="../provider-compare/"><span class="dot"></span>Provider Compare</a><a href="../pre-gen-checklist/"><span class="dot"></span>Pre-Gen Checklist</a><a href="../delivery-checklist/"><span class="dot"></span>Delivery QA</a><a href="../license-checklist/"><span class="dot"></span>License Check</a><p class="group-label">Business & Pricing</p><a href="../breakeven-images/"><span class="dot"></span>Break-even Volume</a><a href="../freelance-pricing/"><span class="dot"></span>Freelance Pricing</a><a href="../margin-calculator/"><span class="dot"></span>Margin</a><a href="../roi-calculator/"><span class="dot"></span>ROI</a><a href="../discount-calculator/"><span class="dot"></span>Discount</a><a href="../invoice-builder/"><span class="dot"></span>Invoice Builder</a><a href="../package-builder/"><span class="dot"></span>Package Builder</a><a href="../time-savings/"><span class="dot"></span>Time Savings</a><p class="group-label">Reference</p><a href="../glossary/"><span class="dot"></span>Glossary</a><a href="../style-library/"><span class="dot"></span>Style Library</a><a href="../model-library/"><span class="dot"></span>Model Library</a><p class="group-label">Workspace</p><a href="../workspace/"><span class="dot"></span>Workspace</a><a href="../reports/"><span class="dot"></span>Reports</a><a href="../templates/"><span class="dot"></span>Templates</a><a href="../settings/" aria-current="page"><span class="dot"></span>Settings</a><a href="../integrations/"><span class="dot"></span>Integrations</a><a href="../plans/"><span class="dot"></span>Plans</a><a href="../faq/"><span class="dot"></span>FAQ</a><a href="../privacy/"><span class="dot"></span>Privacy</a></nav>
-      <div class="workspace-main">
-        <div class="page-title-panel">
-          <div><p class="eyebrow">Workspace</p><h1>Settings</h1><p class="lede">Personal defaults stored locally to speed up repeat estimates.</p></div>
-          <div class="art"><svg viewBox="0 0 480 360" role="img" aria-label="Workspace illustration" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g8c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="g8cb" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect x="0" y="0" width="480" height="360" rx="24" fill="#4f46e5" opacity="0.06"/>
-      <g transform="translate(60 60)">
-        <rect x="0" y="0" width="120" height="100" rx="14" fill="url(#g8c)" opacity="0.9"/>
-        <rect x="140" y="0" width="200" height="100" rx="14" fill="#fff" stroke="#4f46e5" stroke-width="2"/>
-        <rect x="0" y="120" width="200" height="120" rx="14" fill="#fff" stroke="#4f46e5" stroke-width="2"/>
-        <rect x="220" y="120" width="120" height="120" rx="14" fill="url(#g8cb)" opacity="0.9"/>
-        <g stroke="#4f46e5" stroke-width="5" opacity="0.4" stroke-linecap="round">
-          <line x1="160" y1="36" x2="320" y2="36"/><line x1="160" y1="60" x2="280" y2="60"/>
-          <line x1="20" y1="156" x2="180" y2="156"/><line x1="20" y1="180" x2="140" y2="180"/><line x1="20" y1="204" x2="160" y2="204"/>
-        </g>
-      </g></svg></div>
-        </div>
-        <div class="ad-unit" aria-label="Advertisement"><span>Advertisement</span></div>
-        
-    <section class="content-band"><div class="section-heading"><h2>Defaults</h2><p>Saved in this browser and reused as hints across tools.</p></div>
-      <div class="mini-form two-col">
-        <label class="field"><span>Default currency label</span><input data-setting="currency" data-default="USD"></label>
-        <label class="field"><span>Default hourly rate ($)</span><input data-setting="rate" data-default="50" type="number"></label>
-        <label class="field"><span>Default unit cost ($)</span><input data-setting="unit" data-default="0.04" type="number" step="0.01"></label>
-        <label class="field"><span>Default redo %</span><input data-setting="redo" data-default="15" type="number"></label>
+    <section class="hero hero-split">
+    <div class="hero-copy">
+      <p class="eyebrow">Local preferences</p>
+      <h1>Settings</h1>
+      <p class="lede">Browser-side preferences for AI Image Cost Planner.</p>
+      <div class="action-row">
+        <a class="button" href="../tool/">Model the workflow</a>
+        <a class="button secondary" href="../guides/">Read guides</a>
       </div>
-      <div class="toolbar-row" style="margin-top:16px"><button class="button" data-save-settings>Save settings</button><span data-settings-status class="muted-note"></span></div>
-    </section>
+      <div class="hero-stats">
+        <div><span>Pages</span><strong>121</strong></div>
+        <div><span>Family</span><strong>AI Lab</strong></div>
+        <div><span>Export</span><strong>Copy / JSON</strong></div>
       </div>
-    </section>
+    </div>
+    <figure class="visual-frame">
+      <img src="../assets/visual.png" alt="AI Image Cost Planner visual interface concept">
+    </figure>
+  </section><section class="content-band">
+    <div class="section-heading"><span class="eyebrow">Preferences</span><h2>Local Settings</h2></div>
+    <div class="mini-form">
+      <label>Default unit <select data-setting="unit" data-default="metric"><option value="metric">Metric</option><option value="imperial">Imperial</option></select></label>
+      <label>Export label <input data-setting="label" data-default="Review packet" value="Review packet"></label>
+      <label>Notes <textarea data-setting="notes" data-default="" rows="4"></textarea></label>
+      <button class="button" data-save-settings type="button">Save settings</button>
+      <p class="muted" data-settings-status>Stored in this browser only.</p>
+    </div>
+  </section>
   </main>
-  <footer class="footer">
-    <div class="footer-inner">
-      <div>
-        <a class="brand" href="../"><span class="brand-mark">AI</span><span>AI Image Cost Planner</span></a>
-        <p>A suite of 46+ free, browser-side tools for planning, costing and shipping AI-generated images. No signup, no upload — everything runs on your device.</p>
-      </div>
-      <div><h4>Cost & Budget</h4><a href="../tool/">Cost Planner</a><a href="../per-image-cost/">Per-Image Cost</a><a href="../batch-cost/">Batch Cost</a><a href="../upscale-cost/">Upscale Cost</a><a href="../api-vs-subscription/">API vs Subscription</a><a href="../credit-converter/">Credit Converter</a><a href="../gpu-cost/">GPU Cost</a><a href="../storage-cost/">Storage Cost</a></div>
-      <div><h4>Image Specs</h4><a href="../aspect-ratio/">Aspect Ratio</a><a href="../megapixel/">Megapixels</a><a href="../print-resolution/">Pixels → Print</a><a href="../print-size/">Print → Pixels</a><a href="../file-size-estimator/">File Size</a><a href="../resize-dimensions/">Resize</a><a href="../crop-ratio/">Crop Ratio</a><a href="../upscale-factor/">Upscale Factor</a></div>
-      <div><h4>Workflow & More</h4>
-        <a href="../prompt-builder/">Prompt Builder</a><a href="../negative-prompt/">Negative Prompt</a><a href="../generation-schedule/">Schedule Sheet</a><a href="../seed-tracker/">Seed Tracker</a>
-        <a href="../tools/">All tools</a>
-        <a href="../plans/">Plans</a>
-        <a href="../privacy/">Privacy</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 AI Image Cost Planner · agenthubs.org</span>
-      <span>Estimates are planning aids — verify before commercial use.</span>
-    </div>
-  </footer>
+  <footer class="footer"><span>AI Image Cost Planner for agenthubs.org</span><a href="../privacy/">Privacy</a><a href="../sitemap.xml">Sitemap</a></footer>
   
   <script src="../saas.js"></script>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </body>
 </html>
